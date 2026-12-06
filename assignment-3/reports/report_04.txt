@@ -1,0 +1,1 @@
+The search button stops working after I clear the search box.
